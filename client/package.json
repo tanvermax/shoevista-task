@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "dev": "vite",
     "start": "vite",
     "build": "vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
@@ -18,7 +19,7 @@
     "react-slick": "^0.30.2",
     "react-stars": "^2.2.5",
     "react-toastify": "^10.0.5",
-    "tailwindcss-style-animate": "^1.1.6"
+    "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
     "@types/react": "^18.3.3",

@@ -2,17 +2,34 @@ import express from "express";
 import mongoose from "mongoose";
 import cors from "cors";
 import dotenv from "dotenv";
-import router from "./routes/productRoutes.js";
+import { productRoute } from "./routes/productRoutes.js";
+// import router from "./routes/productRoutes.js";
+
 
 dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+    origin: "http://localhost:5000",
+    credentials: true,
+  }));
 
 app.use(express.json());
 
 const PORT = process.env.PORT || 5000;
+
+
+// const router = express.Router();
+
+app.use("/api",productRoute)
+
+
+app.get("/", (_req, res) => {
+  res.send("ShoeVista API is running");
+});
+
+
 
 const connectDB = async () => {
   try {

@@ -4,13 +4,8 @@ import {
     filterProducts,
     getBestSellers,
     getByCategory,
-    getProduct,
-    getProducts,
-    getTopRated,
-    listOfProducts,
-    searchProducts,
-}
-    from "../controllers/productControllers.js";
+    getProduct,getProducts, getTopRated,listOfProducts, searchProducts,
+} from "../controllers/productControllers.js";
 
 const router = express.Router();
 
@@ -45,4 +40,4 @@ router.get('/products/filterBy', filterProducts)
 router.get('/products/:list', listOfProducts)
 
 
-export default router;
+export const productRoute = router;

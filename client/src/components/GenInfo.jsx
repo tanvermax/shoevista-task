@@ -1,11 +1,11 @@
-import React from "react";
+
 import { useNavigate } from "react-router-dom";
 
 const GenInfo = () => {
   const data = [
     {
       src: "/GenInfo/free-shipping.png",
-      title: "Free Shipping",
+      title: "Free shipping",
       text: "On all orders",
     },
     {
